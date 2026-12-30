@@ -1,0 +1,1 @@
+{"client_id":"https://0xnayel.github.io/rc-cimd-test/iamu2.json","client_name":"bb-iamu2","redirect_uris":["https://0xnayel.github.io/rc-cimd-test/cb.html"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"iam:users:read customer_information:customers:read"}
