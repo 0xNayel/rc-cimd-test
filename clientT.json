@@ -1,0 +1,1 @@
+{"client_id":"https://0xnayel.github.io/rc-cimd-test/clientT.json","client_name":"bbtest-t","redirect_uris":["https://0xnayel.github.io/rc-cimd-test/cb.html","http://169.254.169.254/latest/meta-data/"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"*:*:read_write"}
